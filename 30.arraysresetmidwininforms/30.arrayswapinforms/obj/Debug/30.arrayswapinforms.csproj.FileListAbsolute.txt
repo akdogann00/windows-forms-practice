@@ -1,0 +1,10 @@
+C:\Users\abdul\source\repos\30.arrayswapinforms\30.arrayswapinforms\bin\Debug\30.arrayswapinforms.exe.config
+C:\Users\abdul\source\repos\30.arrayswapinforms\30.arrayswapinforms\bin\Debug\30.arrayswapinforms.exe
+C:\Users\abdul\source\repos\30.arrayswapinforms\30.arrayswapinforms\bin\Debug\30.arrayswapinforms.pdb
+C:\Users\abdul\source\repos\30.arrayswapinforms\30.arrayswapinforms\obj\Debug\30.arrayswapinforms.csproj.AssemblyReference.cache
+C:\Users\abdul\source\repos\30.arrayswapinforms\30.arrayswapinforms\obj\Debug\_30.arrayswapinforms.Form1.resources
+C:\Users\abdul\source\repos\30.arrayswapinforms\30.arrayswapinforms\obj\Debug\_30.arrayswapinforms.Properties.Resources.resources
+C:\Users\abdul\source\repos\30.arrayswapinforms\30.arrayswapinforms\obj\Debug\30.arrayswapinforms.csproj.GenerateResource.cache
+C:\Users\abdul\source\repos\30.arrayswapinforms\30.arrayswapinforms\obj\Debug\30.arrayswapinforms.csproj.CoreCompileInputs.cache
+C:\Users\abdul\source\repos\30.arrayswapinforms\30.arrayswapinforms\obj\Debug\30.arrayswapinforms.exe
+C:\Users\abdul\source\repos\30.arrayswapinforms\30.arrayswapinforms\obj\Debug\30.arrayswapinforms.pdb
